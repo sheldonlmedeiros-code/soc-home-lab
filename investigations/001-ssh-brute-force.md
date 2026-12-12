@@ -72,4 +72,8 @@ Screenshots (addresses, hostnames and tokens hidden):
 
 ## 8. Lessons Learned
 
-* **[ADD 2-3 lines in your own words, e.g. field names I relied on, what I would change in the rule, what surprised me.]**
+## 8. Lessons Learned
+
+* **Validating ECS field names first:** Testing the query in Discover before creating the rule showed me that Elastic normalizes Linux SSH failures into structured fields (`event.action: "ssh_login"`, `event.outcome: "failure"`, and `source.ip`), which is much more reliable than matching raw log text.
+* **Understanding rule schedule vs. look-back timing:** Setting the rule to run every 5 minutes with a 1-minute additional look-back creates an effective ~6-minute detection window, which matters when deciding how fast an alert fires versus how easily a slow brute-force attempt could slip past it.
+* **Adding follow-up compromise detection:** Counting failed logins works well to confirm the pipeline end-to-end, but in a real environment I would pair this rule with a higher-priority alert for a successful login following multiple failures from the same `source.ip`, and replace `--insecure` agent enrollment with trusted TLS certificates.
