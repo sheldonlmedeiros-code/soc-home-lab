@@ -28,8 +28,7 @@ This home lab is a self-hosted Security Operations Center (SOC) and detection-en
 3. **Detection & Alerting:** The **Kibana Detection Engine** evaluates scheduled threshold rules against ingested ECS data and generates alerts in the Kibana Security queue when conditions match.
 4. **Administrative Access:** Kibana (`port 5601`) is not exposed to the public internet. Administrative access is restricted to the local lab network and **Tailscale**, using SSH local port forwarding (`ssh -L 5601:localhost:5601`) to access the web interface over an encrypted tunnel.
 
-*(Optional: Add a redacted topology diagram here once created, e.g., `![Lab Topology](../screenshots/lab-topology.png)`)*
-
+![SOC Home Lab Architecture](diagram.jpeg)
 ---
 
 ## 4. Security Boundaries & Lab Trade-Offs
