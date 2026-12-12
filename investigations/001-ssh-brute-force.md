@@ -66,9 +66,10 @@ This is what I would do, not what I did here.
 
 Screenshots (addresses, hostnames and tokens hidden):
 
-* `screenshots/rule-settings.png`
-* `screenshots/alert.png`
-* `screenshots/discover-events.png`
+![Detection Rule Settings](../screenshots/rule-settings.png)
+![Kibana SIEM Alert](../screenshots/alert.png)
+![Kibana Discover View](../screenshots/discover.png)
+![Kibana Discover Authentication Events](../screenshots/discover-events.png)
 
 ## 8. Lessons Learned
 
