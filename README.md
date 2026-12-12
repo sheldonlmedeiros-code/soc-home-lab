@@ -10,7 +10,8 @@ A small home lab for practicing security monitoring: log collection, detection e
 * **Remote administration:** Tailscale to reach the Proxmox host
 * **Backups:** Proxmox `vzdump` to external storage (restore not yet tested)
 
-> Add a diagram at `architecture/diagram.png`. Leave out real IP addresses.
+## Lab Architecture
+![SOC Home Lab Architecture](architecture/diagram.jpeg)
 
 ## Detections
 
